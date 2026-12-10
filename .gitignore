@@ -1,1 +1,5 @@
 plugin/evals/results/
+
+# Claude Code desktop: per-session worktrees
+.claude/worktrees/
+.claude/settings.local.json
